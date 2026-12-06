@@ -16,5 +16,5 @@
 
 <p align="center">
 <b>CAUTION: As you can probably tell, this GitHub uses images of medical devices (such as syringes) as decoration.
-<br><sup><sub>If you have trypanophobia (fear of needles), nosocomephobia (fear of hospitals), iatrophobia (fear of doctors), hemophobia (fear of blood), or anything similar, it might be a better idea to close this page now.</sub></sup></b>
+<br><sup><sub>If you have trypanophobia (fear of needles), nosocomephobia (fear of hospitals), iatrophobia (fear of doctors), hemophobia (fear of blood), or any similar fears, it is preferred you close this page now for your own safety.</sub></sup></b>
 </p>
